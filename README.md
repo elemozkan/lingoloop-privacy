@@ -1,1 +1,0 @@
-# lingoloop-privacy
